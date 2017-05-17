@@ -39,7 +39,7 @@ $ git merge upstream/relay rsk_upgrade
 $ git rebase -i HEAD~10 #where 10 is the number of commits in the upgrade
 ``` 
 
-Squash all the new commits (without a prefix `PX` or `RSK`) into a single commit called `RSK $DATE` like "RSK 201705011" referencing the day of the last included commit
+Squash all the new commits (without a prefix `PX` or `RSK`) into a single commit called `RSK $DATE` like "RSK 20170506" referencing the day of the last included commit
 
 ## Continuous Integration of PX RSKSOA
 
