@@ -1,7 +1,7 @@
 Features | PlanetX Boilerplate RSKSOA
 ======
 
-Core Settings and Modules
+Core Settings and Modules (based on PX Crater)
 ------
 
 <!-- TOC depthFrom:1 depthTo:3 orderedList:false updateOnSave:true withLinks:true -->
