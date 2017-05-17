@@ -28,8 +28,8 @@ Core Settings and Modules (based on PX Crater)
 
 ## Continuous Integration
 
-- [ ] .travis.yml
-- [ ] coveralls
+- [x] .travis.yml
+- [x] coveralls
 - [ ] greenkeeper
 
 ## Config
