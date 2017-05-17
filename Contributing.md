@@ -1,4 +1,3 @@
-# Contributing
 This document will grow to explain contributing guidelines.
 
 ## GitFlow
