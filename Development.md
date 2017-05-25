@@ -1,5 +1,3 @@
-Developing planetx-boilerplate-rsksoa
-======
 [![Stories in Ready](https://badge.waffle.io/Falieson/planetx-boilerplate-rsksoa.png?label=ready&title=Ready)](http://waffle.io/Falieson/planetx-boilerplate-rsksoa)
 [![Stories in In Progress](https://badge.waffle.io/Falieson/planetx-boilerplate-rsksoa.png?label=in%20progress&title=In%20Progress)](http://waffle.io/Falieson/planetx-boilerplate-rsksoa)
 [![Stories in Develop](https://badge.waffle.io/Falieson/planetx-boilerplate-rsksoa.png?label=ready%20to-%20merge&title=Develop)](http://waffle.io/Falieson/planetx-boilerplate-rsksoa)
