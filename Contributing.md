@@ -4,21 +4,21 @@
 ---
 This document will grow to explain contributing guidelines.
 
-## GitFlow
+## Chat | Project Collaboration
+To request an invite to the project slack server create an issue titled "Slack invite" and include your email address .
+
+
+## Roadmap | Project Management
+https://waffle.io/Falieson/planetx-boilerplate-rsksoa
+
+
+## Git Flow
 This project is using a [GitFlow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow).
 
 If you have questions/comments make an issue. 
 
 
-## Project Collaboration
-To request an invite to the project slack server create an issue titled "Slack invite" and include your email address .
-
-
-## Project Management
-https://waffle.io/Falieson/planetx-boilerplate-rsksoa
-
-
-## Semantic-Release & Committing
+## Committing & Releases
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
 [![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg)](https://github.com/semantic-release/semantic-release)
 ---
