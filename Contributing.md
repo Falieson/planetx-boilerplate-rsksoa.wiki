@@ -15,7 +15,7 @@ https://waffle.io/Falieson/planetx-boilerplate-rsksoa
 ## Git Flow
 This project is using a [GitFlow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow).
 
-If you have questions/comments refer to the [Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/) or make an issue. 
+If you have questions/comments refer to the [GitFlow Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/) or make an issue. 
 
 
 ## Committing & Releases
